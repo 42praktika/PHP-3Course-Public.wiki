@@ -1,2 +1,13 @@
 Курс по продвинутому PHP
 Теоретические материалы и инструкции будут собраны здесь
+
+***
+
+[Журнал](https://docs.google.com/spreadsheets/d/1G7RbPVZETOKW048LhoQGXlMY065bs1runXQ1zgmJBBk/edit#gid=0)
+
+***
+
+Занятия:
+1. Полезные модули
+    - [[Curl|1.-Curl]]
+    - [[Memcache|1.-Memcache]]
