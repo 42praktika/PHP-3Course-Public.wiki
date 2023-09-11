@@ -11,3 +11,4 @@
 1. Полезные модули
     - [[Curl|1.-Curl]]
     - [[Memcache|1.-Memcache]]
+2. [[Guzzle|2.-Guzzle]]
