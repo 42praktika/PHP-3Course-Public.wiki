@@ -14,4 +14,7 @@
 
 2. [[Guzzle|2.-Guzzle]]
 3. [[Symfony: Введение|3.-Symfony:-Введение]]
-4. [[Symfony: TWIG | 4.-TWIG]]
+4. 
+    - [[Symfony: TWIG | 4.-TWIG]]
+    - [[Symfony: Assets | 4.-Symfony:-Assets]]
+    - [[Symfony: Debug | 4.-Symfony:-Debug]]
