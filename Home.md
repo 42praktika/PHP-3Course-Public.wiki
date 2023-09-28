@@ -7,7 +7,7 @@
 
 ***
 
-Занятия:
+# Занятия:
 1. Полезные модули
     - [[Curl|1.-Curl]]
     - [[Memcache|1.-Memcache]]
@@ -18,3 +18,10 @@
     - [[Symfony: TWIG | 4.-TWIG]]
     - [[Symfony: Assets | 4.-Symfony:-Assets]]
     - [[Symfony: Debug | 4.-Symfony:-Debug]]
+
+***
+# Задания: 
+
+[[ Домашнее задание 1 | HW-1 ]] (срок 2 октября)
+
+[[Проект 1 | Project-1 ]] (срок 30 октября)
