@@ -18,6 +18,7 @@
     - [[Symfony: TWIG | 4.-TWIG]]
     - [[Symfony: Assets | 4.-Symfony:-Assets]]
     - [[Symfony: Debug | 4.-Symfony:-Debug]]
+5. [[Symfony: Doctrine | 5.-Symfony:-Doctrine]]
 
 ***
 # Задания: 
