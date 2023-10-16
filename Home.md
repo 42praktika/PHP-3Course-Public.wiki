@@ -20,6 +20,7 @@
     - [[Symfony: Debug | 4.-Symfony:-Debug]]
 5. [[Symfony: Doctrine | 5.-Symfony:-Doctrine]]
 6. [[Symfony: Services | 6.-Symfony:-Services]]
+7. [[Symfony: Security | 7.-Symfony:-Security]]
 
 ***
 # Задания: 
