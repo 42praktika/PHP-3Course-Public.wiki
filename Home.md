@@ -22,7 +22,7 @@
 6. [[Symfony: Services | 6.-Symfony:-Services]]
 7. [[Symfony: Security | 7.-Symfony:-Security]]
 8. [[Symfony: Validation | 8.-Symfony:-Validation]]
-9. [[Хорошие и плохие практики в PHP | 1.-Best-Practices]]
+9. [[Хорошие и плохие практики в PHP | 9.-Best-Practices]]
 ***
 # Задания: 
 
