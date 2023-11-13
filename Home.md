@@ -23,6 +23,7 @@
 7. [[Symfony: Security | 7.-Symfony:-Security]]
 8. [[Symfony: Validation | 8.-Symfony:-Validation]]
 9. [[Хорошие и плохие практики в PHP | 9.-Best-Practices]]
+10. [[Symfony: Forms| 10.-Symfony:-Forms]]
 ***
 # Задания: 
 
