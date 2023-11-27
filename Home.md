@@ -25,6 +25,7 @@
 9. [[Хорошие и плохие практики в PHP | 9.-Best-Practices]]
 10. [[Symfony: Forms| 10.-Symfony:-Forms]]
 11. [[Symfony: Console | 11.-Symfony:-Console]]
+12. [[Symfony: Translation | 12.-Symfony:-Translation ]]
 ***
 # Задания: 
 
