@@ -26,6 +26,7 @@
 10. [[Symfony: Forms| 10.-Symfony:-Forms]]
 11. [[Symfony: Console | 11.-Symfony:-Console]]
 12. [[Symfony: Translation | 12.-Symfony:-Translation ]]
+13. [[Symfony: Testing | 13.-Symfony:-Testing ]]
 ***
 # Задания: 
 
