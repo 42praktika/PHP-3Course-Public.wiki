@@ -27,6 +27,7 @@
 11. [[Symfony: Console | 11.-Symfony:-Console]]
 12. [[Symfony: Translation | 12.-Symfony:-Translation ]]
 13. [[Symfony: Testing | 13.-Symfony:-Testing ]]
+14. [[Symfony: Mailer | 14.-Symfony:-Mailer ]]
 ***
 # Задания: 
 
