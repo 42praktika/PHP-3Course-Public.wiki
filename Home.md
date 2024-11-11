@@ -3,7 +3,7 @@
 
 ***
 
-[Журнал](https://docs.google.com/spreadsheets/d/1G7RbPVZETOKW048LhoQGXlMY065bs1runXQ1zgmJBBk/edit#gid=0)
+[Журнал](https://docs.google.com/spreadsheets/d/17PTfKtDdq9WP4aX41YCaatW-2zBkE-42zq1AkmpCHXo/edit?usp=sharing)
 
 ***
 
@@ -31,15 +31,5 @@
 ***
 # Задания: 
 
-[[ Домашнее задание 1 | HW-1 ]] (срок 2 октября)
+[[ Домашнее задание 1 | HW-1 ]] (срок 15 ноября)
 
-[[ Домашнее задание 2 | HW-2 ]] (срок 16 октября)
-
-[[ Домашнее задание 3 | HW-3 ]] (срок 13 ноября)
-
-[[ Домашнее задание 4 | HW-4 ]] (срок 11 декабря)
-
-
-[[Проект 1 | Project-1 ]] (срок 30 октября)
-
-[[Проект 2 | Project-2 ]] (срок 25 декабря)
