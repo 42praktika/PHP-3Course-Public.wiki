@@ -29,7 +29,7 @@
 13. [[Symfony: Testing | 13.-Symfony:-Testing ]]
 14. [[Symfony: Mailer | 14.-Symfony:-Mailer ]]
 15. [[Symfony: Cache | 15.-Symfony:-Cache ]]
-16. [[Symfony: Sessions | 15.-Symfony:-Sessions ]]
+16. [[Symfony: Sessions | 16.-Symfony:-Sessions ]]
 ***
 # Задания: 
 
