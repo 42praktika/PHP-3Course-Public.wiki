@@ -3,7 +3,7 @@
 
 ***
 
-[Журнал](https.//docs.google.com/spreadsheets/d/17PTfKtDdq9WP4aX41YCaatW-2zBkE-42zq1AkmpCHXo/edit?usp=sharing)
+[Журнал](https://docs.google.com/spreadsheets/d/1F7CBaAs4YTTE2MbR0LJmZabqYvCQfCIRlFYP5-8BNF8/edit?usp=sharing)
 
 ***
 
