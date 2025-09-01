@@ -2,7 +2,7 @@
 
 Написать скрипт weather_curl.php, который:
 
-* Отправляет GET-запрос к публичному API (например, [Open-Meteo](https://open-meteo.com/) или [JSONPlaceholder](https://jsonplaceholder.typicode.com/)).
+* Отправляет GET-запрос при помощи Curl к публичному API (например, [Open-Meteo](https://open-meteo.com/) или [JSONPlaceholder](https://jsonplaceholder.typicode.com/)).
 
 * Получает данные (например, прогноз погоды или список постов).
 
