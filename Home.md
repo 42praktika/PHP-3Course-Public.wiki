@@ -46,9 +46,9 @@
 
 [[ Домашнее задание 6 | HW-6 ]] Form+Validation
 
-[[ Домашнее задание 7 | HW-7 ]] MLP проекта
+[[ Домашнее задание 7 | HW-7 ]] Console+Translation
 
-[[ Домашнее задание 8 | HW-8 ]] Console+Translation
+[[ Домашнее задание 8 | HW-8 ]] MLP проекта
 
 
 [[ Проект | Project ]]
