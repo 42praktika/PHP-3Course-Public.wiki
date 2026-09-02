@@ -4,7 +4,7 @@
 
 ***
 
-[Журнал](https://docs.google.com/spreadsheets/d/1F7CBaAs4YTTE2MbR0LJmZabqYvCQfCIRlFYP5-8BNF8/edit?usp=sharing)
+[Журнал](https://docs.google.com/spreadsheets/d/1G12QiBU7NyldCGAEy2z4FmngJWppBOowakCh0H5uSwY/edit?usp=sharing)
 
 ***
 
