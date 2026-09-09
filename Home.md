@@ -14,7 +14,7 @@
 2. Полезные модули
     - [[Curl|2.-Curl]]
     - [[Guzzle|2.-Guzzle]]
-    - [[Memcache|2.-Memcached]]
+    - [[Memcached|2.-Memcached]]
 <!--
 3. [[Symfony. Введение|3.-Symfony.-Введение]]
 4. 
