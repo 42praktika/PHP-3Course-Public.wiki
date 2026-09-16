@@ -15,6 +15,7 @@
     - [[Curl|2.-Curl]]
     - [[Guzzle|2.-Guzzle]]
     - [[Memcached|2.-Memcached]]
+    - [[Redis|2.-Redis]]
 <!--
 3. [[Symfony. Введение|3.-Symfony.-Введение]]
 4. 
