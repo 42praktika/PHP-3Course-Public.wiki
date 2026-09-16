@@ -16,8 +16,8 @@
     - [[Guzzle|2.-Guzzle]]
     - [[Memcached|2.-Memcached]]
     - [[Redis|2.-Redis]]
-<!--
 3. [[Symfony. Введение|3.-Symfony.-Введение]]
+<!--
 4. 
     - [[Symfony. TWIG | 4.-TWIG]]
     - [[Symfony. Assets | 4.-Symfony.-Assets]]
@@ -44,5 +44,6 @@
 
 1. [[ Домашнее задание 1 | HW-1 ]] Базовые скрипты
 2. [[ Домашнее задание 2 | HW-2 ]] Guzzle и 2 апи
+3. [[ Домашнее задание 3 | HW-3 ]] Symfony: контроллеры
 
 [[ Проект | Project ]]
