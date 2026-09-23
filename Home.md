@@ -17,10 +17,10 @@
     - [[Memcached|2.-Memcached]]
     - [[Redis|2.-Redis]]
 3. [[Symfony. Введение|3.-Symfony.-Введение]]
-<!--
-4. 
+4. Symfony. Работа с Frontend
     - [[Symfony. TWIG | 4.-TWIG]]
     - [[Symfony. Assets | 4.-Symfony.-Assets]]
+    - [[Symfony. AssetMapper | 4.-Symfony.-AssetMapper]]
     - [[Symfony. Debug | 4.-Symfony.-Debug]]
 5. [[Symfony. Doctrine | 5.-Symfony.-Doctrine]]
 6. [[Symfony. Services | 6.-Symfony.-Services]]
