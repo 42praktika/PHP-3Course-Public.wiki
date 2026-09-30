@@ -23,7 +23,7 @@
     - [[Symfony. AssetMapper | 4.-Symfony.-AssetMapper]]
     - [[Symfony. Debug | 4.-Symfony.-Debug]]
 5. [[Symfony. Doctrine | 5.-Symfony.-Doctrine]]
-6. [[Symfony. Services | 6.-Symfony.-Services]]
+<!--6. [[Symfony. Services | 6.-Symfony.-Services]]
 7. [[Symfony. Security | 7.-Symfony.-Security]]
 8. [[Symfony. Validation | 8.-Symfony.-Validation]]
 9. [[Хорошие и плохие практики в PHP | 9.-Best-Practices]]
@@ -45,5 +45,6 @@
 1. [[ Домашнее задание 1 | HW-1 ]] Базовые скрипты
 2. [[ Домашнее задание 2 | HW-2 ]] Guzzle и 2 апи
 3. [[ Домашнее задание 3 | HW-3 ]] Symfony: контроллеры
+4. [[ Домашнее задание 4 | HW-4 ]] Symfony: БД
 
 [[ Проект | Project ]]
