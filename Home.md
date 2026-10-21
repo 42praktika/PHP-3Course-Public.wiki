@@ -25,9 +25,10 @@
 5. [[Symfony. Doctrine | 5.-Symfony.-Doctrine]]
 6. [[Symfony. Services | 6.-Symfony.-Services]]
 7. [[Symfony. Security | 7.-Symfony.-Security]]
-8. [[Symfony. Forms| 8.-Symfony.-Forms]]
+8.
+   - [[Symfony. Validation | 8.-Symfony.-Validation]]
+   - [[Symfony. Forms| 8.-Symfony.-Forms]]
 
-   [[Symfony. Validation | 8.-Symfony.-Validation]]
 <!--9. [[Хорошие и плохие практики в PHP | 9.-Best-Practices]]
 
 11. [[Symfony. Console | 11.-Symfony.-Console]]
