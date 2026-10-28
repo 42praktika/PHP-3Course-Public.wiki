@@ -29,9 +29,9 @@
    - [[Symfony. Validation | 8.-Symfony.-Validation]]
    - [[Symfony. Forms| 8.-Symfony.-Forms]]
 
-<!--9. [[Хорошие и плохие практики в PHP | 9.-Best-Practices]]
+9. [[Хорошие и плохие практики в PHP | 9.-Best-Practices]]
 
-11. [[Symfony. Console | 11.-Symfony.-Console]]
+<!-- 11. [[Symfony. Console | 11.-Symfony.-Console]]
 12. [[Symfony. Translation | 12.-Symfony.-Translation ]]
 13. [[Symfony. Testing | 13.-Symfony.-Testing ]]
 14. [[Symfony. Mailer | 14.-Symfony.-Mailer ]]
@@ -51,5 +51,6 @@
 4. [[ Домашнее задание 4 | HW-4 ]] Symfony: БД
 5. [[ Домашнее задание 5 | HW-5 ]] Symfony: сервисы
 6. [[ Домашнее задание 6 | HW-6 ]] Symfony: формы, безопасность и валидация
+7. [[ Домашнее задание 7 | HW-7 ]] MVP проекта
 
 [[ Проект | Project ]]
