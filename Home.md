@@ -31,8 +31,8 @@
 
 9. [[Хорошие и плохие практики в PHP | 9.-Best-Practices]]
 10. [[Symfony. Console | 10.-Symfony.-Console]]
-<!-- 12. [[Symfony. Translation | 12.-Symfony.-Translation ]]
-13. [[Symfony. Testing | 13.-Symfony.-Testing ]]
+11. [[Symfony. Translation | 11.-Symfony.-Translation ]]
+<!-- 13. [[Symfony. Testing | 13.-Symfony.-Testing ]]
 14. [[Symfony. Mailer | 14.-Symfony.-Mailer ]]
 15. [[Symfony. Cache | 15.-Symfony.-Cache ]]
 16. [[Symfony. Sessions | 16.-Symfony.-Sessions ]]
@@ -51,5 +51,6 @@
 5. [[ Домашнее задание 5 | HW-5 ]] Symfony: сервисы
 6. [[ Домашнее задание 6 | HW-6 ]] Symfony: формы, безопасность и валидация
 7. [[ Домашнее задание 7 | HW-7 ]] MVP проекта
+8. [[ Домашнее задание 8 | HW-8 ]] Symfony: Консольное приложение и локализация
 
 [[ Проект | Project ]]
