@@ -36,8 +36,8 @@
 13.
     - [[Symfony. Mailer | 13.-Symfony.-Mailer ]]
     - [[Symfony. EventDispatcher | 13.-Symfony.-EventDispatcher ]]
-<!-- 15. [[Symfony. Cache | 15.-Symfony.-Cache ]]
-16. [[Symfony. Sessions | 16.-Symfony.-Sessions ]]
+14. [[Symfony. Cache | 14.-Symfony.-Cache ]]
+<!-- 16. [[Symfony. Sessions | 16.-Symfony.-Sessions ]]
 17. [[Symfony. Filesystem | 17.-Symfony.-Filesystem ]]
 18. [[Блокировки| 18.-Блокировки]]
 -->
