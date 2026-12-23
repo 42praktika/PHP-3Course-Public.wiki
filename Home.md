@@ -38,9 +38,9 @@
     - [[Symfony. EventDispatcher | 13.-Symfony.-EventDispatcher ]]
 14. [[Symfony. Cache | 14.-Symfony.-Cache ]]
 15. [[Symfony. Sessions | 15.-Symfony.-Sessions ]]
-<!-- 17. [[Symfony. Filesystem | 17.-Symfony.-Filesystem ]]
-18. [[Блокировки| 18.-Блокировки]]
--->
+16.
+    - [[Symfony. Filesystem | 16.-Symfony.-Filesystem ]]
+    - [[Блокировки| 16.-Блокировки]]
 
 ***
 
